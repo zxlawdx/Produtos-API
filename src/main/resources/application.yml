@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: produtos-api
+
+  datasource:
+    url: BASE_URL
+    username: USER
+    password: PASSWORD
+
+    hikari:
+      maximum-pool-size: 5
+      minimum-idle: 1
+      max-lifetime: 240000
+      idle-timeout: 30000
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
